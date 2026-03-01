@@ -1,0 +1,126 @@
+/* Reset básico para remover margens e paddings padrão do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Faz padding e border não aumentarem o tamanho do elemento */
+  font-family: "Poppins", sans-serif;
+}
+
+/* Centraliza o conteúdo no meio da tela */
+body {
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente */
+  min-height: 100vh;       /* Ocupa 100% da altura da tela */
+  background: url(./image/login-page-background.jpg);
+  background-size: cover;  /* Faz a imagem cobrir toda a tela */
+  background-position: center;
+}
+
+/* Caixa principal do login */
+.container{
+    width: 420px;
+    background-color: transparent; /* Fundo transparente */
+    border: 2px solid rgba(255,255,255, .2);
+    border-radius: 10px;
+    color: #fff; /* Cor padrão do texto */
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0,0,0, .2);
+}
+
+/* Título do formulário */
+.container h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+/* Caixa que envolve input + ícone */
+.input-box {
+    position: relative; /* Necessário para posicionar o ícone dentro */
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+/* Estilização dos inputs */
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255, .2);
+    border-radius: 40px;
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px; 
+    /* padding-right maior para não sobrepor o ícone */
+}
+
+/* Cor do placeholder */
+.input-box input::placeholder{
+    color: #c5c5c5;
+}
+
+/* Posiciona o ícone dentro do input */
+.input-box img {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Área "lembrar senha" e "esqueci senha" */
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+
+/* Estilização do checkbox */
+.remember-forgot label input {
+    accent-color: #fff;
+    margin-right: 5px;
+}
+
+/* Link padrão */
+.remember-forgot a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Hover do link */
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+/* Botão de login */
+.login {
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0,0,0, .1);
+}
+
+/* Efeito hover do botão */
+.login:hover {
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255, .2);
+    color: #fff;
+    transition: 0.1s;
+}
+
+/* Link de cadastro */
+.register-link a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

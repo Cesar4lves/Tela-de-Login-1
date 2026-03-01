@@ -1,0 +1,55 @@
+# 📌 Tela de Login - Projeto HTML & CSS
+
+Projeto simples de uma tela de login desenvolvida utilizando apenas **HTML5** e **CSS3**.
+
+## 🚀 Objetivo
+
+Este projeto foi criado com o objetivo de praticar:
+
+- Estruturação semântica em HTML
+- Estilização com CSS
+- Posicionamento com Flexbox
+- Uso de background responsivo
+- Estilização de formulários
+- Efeitos hover
+- Organização de código
+
+## 🖥️ Tecnologias Utilizadas
+
+- HTML5
+- CSS3
+- Google Fonts (Poppins)
+- Ícones externos (Icons8)
+
+## 📷 Preview
+
+Tela de login com:
+- Campo de email
+- Campo de senha
+- Checkbox "Lembrar senha"
+- Link "Esqueci a senha"
+- Botão de login
+- Link para cadastro
+
+## 📚 Conceitos Aplicados
+
+- Reset CSS
+- Box-sizing
+- Flexbox
+- Position relative e absolute
+- Pseudo-classes (:hover)
+- Customização de inputs
+- Uso de `accent-color` em checkbox
+
+## 🔧 Meus Próximos Passos
+
+- Validação com JavaScript
+- Responsividade para telas menores
+- Animações suaves
+- Modo escuro/claro
+- Integração com backend
+
+## 🎯 Autor
+
+Desenvolvido por **Cesar**  
+Estudante de Desenvolvimento Front-end
